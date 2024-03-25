@@ -4,6 +4,13 @@
 
 api调用频率限制自行控制，api不提供版本兼容，每个发行版只支持最新的api，文档会保留旧版本api信息。
 
+# 首页接口
+## 搜索
+
+## 预览HTML
+
+## 快捷管理
+
 
 # 用户相关
 
@@ -35,6 +42,29 @@ data json字段：
 
 
 # 后台
+
+## 账户管理
+
+> 仅管理员视角有效
+
+### 获取用户列表
+接口地址：/manager/user
+请求方式：GET
+
+接口参数：
+|参数|类型|描述|
+|---|---|---|
+| page | int | 页数 |
+
+data json字段：
+| 字段 | 类型 | 描述 |
+| --- | --- | --- |
+| id | int | 用户id |
+| username | string | 用户名 |
+| email | string | 邮箱 |
+| password | string | 密码 |
+| created_at | string | 创建时间|
+| updated_at | string | 最近修改时间|
 
 # SingleFile
 ## 保存HTML
